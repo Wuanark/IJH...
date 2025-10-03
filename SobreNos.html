@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sobre Nós - IJH Investimentos</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css">
+  <link rel="stylesheet" href="SobreNos.css">
+</head>
+<body>
+  <!-- Efeito de partículas circulares de fundo -->
+  <div class="floating-particles">
+    <div class="particle-circle circle-1"></div>
+    <div class="particle-circle circle-2"></div>
+    <div class="particle-circle circle-3"></div>
+    <div class="particle-circle circle-4"></div>
+    <div class="particle-circle circle-5"></div>
+    <div class="particle-circle circle-6"></div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="header" class="header">
+    <div class="header-container">
+      <div class="logo">
+        <img src="Logo IJH PNG.png" alt="IJH Investimentos" class="logo-image">
+      </div>
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link-item">Início</a></li>
+          <li><a href="SobreNos.html" class="nav-link-item active">Sobre Nós</a></li>
+          <li><a href="services.html" class="nav-link-item">Serviços</a></li>
+          <li><a href="ComoFunciona.html" class="nav-link-item">Como Funciona</a></li>
+          <li><a href="SerPrestador.html" class="nav-link-item">Seja Prestador</a></li>
+          <li><a href="contato.html" class="nav-link-item">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button id="hamburger" class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- SIDEBAR MOBILE -->
+  <aside id="sidebar" class="sidebar" aria-hidden="true">
+    <div class="sidebar-close">
+      <i class="fas fa-times"></i>
+    </div>
+    <ul>
+      <li><a href="index.html" class="sidebar-link"><i class="fas fa-home sidebar-icon"></i>Início</a></li>
+      <li><a href="SobreNos.html" class="sidebar-link active"><i class="fas fa-info-circle sidebar-icon"></i>Sobre Nós</a></li>
+      <li><a href="services.html" class="sidebar-link"><i class="fas fa-tools sidebar-icon"></i>Serviços</a></li>
+      <li><a href="ComoFunciona.html" class="sidebar-link"><i class="fas fa-cogs sidebar-icon"></i>Como Funciona</a></li>
+      <li><a href="SerPrestador.html" class="sidebar-link"><i class="fas fa-user-tie sidebar-icon"></i>Seja Prestador</a></li>
+      <li><a href="contato.html" class="sidebar-link"><i class="fas fa-envelope sidebar-icon"></i>Contato</a></li>
+    </ul>
+  </aside>
+
+  <!-- HERO SECTION -->
+  <section class="about-hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Conectando Talentos a Oportunidades</h1>
+      <p class="hero-subtitle">A ponte segura entre quem precisa e quem faz bem</p>
+      
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-count="+100">0</span>
+          <span class="stat-label">Serviços Concluídos</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="98">0</span>
+          <span class="stat-symbol">%</span>
+          <span class="stat-label">Satisfação do Cliente</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="71">0</span>
+          <span class="stat-label">Prestadores Ativos</span>
+        </div>
+      </div>
+
+      <div class="hero-buttons">
+        <a href="contato.html" class="hero-btn hero-btn-primary">
+          <span class="btn-icon"><i class="fas fa-handshake"></i></span>
+          Quero Contratar um Serviço
+        </a>
+        <a href="SerPrestador.html" class="hero-btn hero-btn-secondary">
+          <span class="btn-icon"><i class="fas fa-user-tie"></i></span>
+          Quero Ser Prestador
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="floating-cards">
+        <div class="card card-1">
+          <i class="fas fa-tools"></i>
+          <span>Reformas</span>
+        </div>
+        <div class="card card-2">
+          <i class="fas fa-paint-roller"></i>
+          <span>Pintura</span>
+        </div>
+        <div class="card card-3">
+          <i class="fas fa-bolt"></i>
+          <span>Elétrica</span>
+        </div>
+        <div class="card card-4">
+          <i class="fas fa-faucet"></i>
+          <span>Hidráulica</span>
+        </div>
+        <div class="card card-5">
+          <i class="fas fa-laptop-code"></i>
+          <span>Tecnologia</span>
+        </div>
+        <div class="card card-6">
+          <i class="fas fa-bullhorn"></i>
+          <span>Marketing</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE NÓS SECTION -->
+  <section id="sobre" class="about-section">
+    <div class="about-container">
+      <div class="about-header">
+        <h2>Nossa Essência</h2>
+        <p>Conheça a força por trás da IJH Investimentos</p>
+      </div>
+
+      <div class="about-content">
+        <div class="about-intro">
+          <div class="intro-text">
+            <h3>A Ponte Segura entre Quem Precisa e Quem Faz Bem</h3>
+            <p>A IJH Investimentos nasceu da visão de Isaac Hermínio, um empreendedor moçambicano que identificou a necessidade de criar um elo de confiança entre clientes e prestadores de serviços. Nossa missão é transformar a maneira como as pessoas contratam serviços técnicos e especializados em Moçambique.</p>
+            <p>Desde nossa fundação, temos trabalhado para construir um ecossistema onde a transparência, segurança e qualidade são os pilares de cada interação. Acreditamos que todos deservecem acesso a serviços confiáveis e profissionais qualificados.</p>
+          </div>
+          <div class="intro-image">
+            <img src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg" alt="Equipe IJH Investimentos">
+            <div class="image-overlay">
+              <span>+3 Anos no Mercado</span>
+              <span>100% Focados em Moçambique</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="methodology-section">
+          <h3 class="section-title">Nossa Metodologia de Conexão</h3>
+          <p class="section-subtitle">Um processo cuidadosamente elaborado para garantir os melhores resultados</p>
+          
+          <div class="methodology-container">
+            <div class="methodology-process">
+              <div class="process-step">
+                <div class="step-icon">
+                  <i class="fas fa-search"></i>
+                </div>
+                <div class="step-content">
+                  <h4>Seleção Rigorosa</h4>
+                  <p>Analisamos minuciosamente cada prestador, verificando habilidades, experiência e histórico para garantir qualidade.</p>
+                </div>
+                <div class="step-connector"></div>
+              </div>
+              
+              <div class="process-step">
+                <div class="step-icon">
+                  <i class="fas fa-handshake"></i>
+                </div>
+                <div class="step-content">
+                  <h4>Match Perfeito</h4>
+                  <p>Utilizamos algoritmos inteligentes para conectar clientes com os prestadores mais adequados para cada necessidade específica.</p>
+                </div>
+                <div class="step-connector"></div>
+              </div>
+              
+              <div class="process-step">
+                <div class="step-icon">
+                  <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="step-content">
+                  <h4>Proteção Integral</h4>
+                  <p>Oferecemos segurança em todas as etapas, desde contratos claros até sistemas de pagamento protegidos.</p>
+                </div>
+                <div class="step-connector"></div>
+              </div>
+              
+              <div class="process-step">
+                <div class="step-icon">
+                  <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="step-content">
+                  <h4>Acompanhamento Contínuo</h4>
+                  <p>Monitoramos cada serviço desde o início até a conclusão, garantindo satisfação e qualidade em cada etapa.</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="methodology-visual">
+              <div class="visual-container">
+                <div class="visual-center">
+                  <i class="fas fa-network-wired"></i>
+                </div>
+                <div class="visual-orbits">
+                  <div class="orbit orbit-1">
+                    <div class="orbit-item">
+                      <i class="fas fa-search"></i>
+                    </div>
+                  </div>
+                  <div class="orbit orbit-2">
+                    <div class="orbit-item">
+                      <i class="fas fa-handshake"></i>
+                    </div>
+                  </div>
+                  <div class="orbit orbit-3">
+                    <div class="orbit-item">
+                      <i class="fas fa-shield-alt"></i>
+                    </div>
+                  </div>
+                  <div class="orbit orbit-4">
+                    <div class="orbit-item">
+                      <i class="fas fa-chart-line"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSÃO, VISÃO E VALORES -->
+  <section class="mv-section">
+    <div class="mv-container">
+      <h2 class="section-title">Nossos Pilares</h2>
+      <p class="section-subtitle">Os fundamentos que guiam cada decisão e ação na IJH</p>
+      
+      <div class="mv-grid">
+        <div class="mv-card">
+          <div class="mv-icon">
+            <i class="fas fa-bullseye"></i>
+          </div>
+          <h3>Missão</h3>
+          <p>Conectar clientes a prestadores de serviços qualificados através de uma plataforma segura, transparente e eficiente, garantindo satisfação mútua e resultados excepcionais.</p>
+        </div>
+        
+        <div class="mv-card">
+          <div class="mv-icon">
+            <i class="fas fa-eye"></i>
+          </div>
+          <h3>Visão</h3>
+          <p>Tornar-nos a principal referência em intermediação de serviços em Moçambique, expandindo para outros países africanos e criando um ecossistema de confiança e qualidade.</p>
+        </div>
+        
+        <div class="mv-card">
+          <div class="mv-icon">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3>Valores</h3>
+          <ul class="values-list">
+            <li><i class="fas fa-check"></i> Confiança e Integridade</li>
+            <li><i class="fas fa-check"></i> Transparência Total</li>
+            <li><i class="fas fa-check"></i> Compromisso com a Excelência</li>
+            <li><i class="fas fa-check"></i> Inovação Constante</li>
+            <li><i class="fas fa-check"></i> Justiça nas Transações</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="differentials-section">
+    <div class="diff-container">
+      <h2 class="section-title">O Que Nos Torna Únicos</h2>
+      <p class="section-subtitle">Diferentes em essência, excelentes em execução</p>
+      
+      <div class="diff-tabs">
+        <div class="tab-buttons">
+          <button class="tab-button active" data-tab="tab1">
+            <i class="fas fa-file-contract"></i>
+            Contratos
+          </button>
+          <button class="tab-button" data-tab="tab2">
+            <i class="fas fa-lock"></i>
+            Pagamento
+          </button>
+          <button class="tab-button" data-tab="tab3">
+            <i class="fas fa-percentage"></i>
+            Comissão
+          </button>
+          <button class="tab-button" data-tab="tab4">
+            <i class="fas fa-shield-alt"></i>
+            Proteção
+          </button>
+          <button class="tab-button" data-tab="tab5">
+            <i class="fas fa-star"></i>
+            Pioneirismo
+          </button>
+          <button class="tab-button" data-tab="tab6">
+            <i class="fas fa-headset"></i>
+            Suporte
+          </button>
+        </div>
+        
+        <div class="tab-content">
+          <div class="tab-pane active" id="tab1">
+            <div class="tab-visual">
+              <i class="fas fa-file-contract"></i>
+            </div>
+            <div class="tab-text">
+              <h3>Contratos Claros e Seguros</h3>
+              <p>Documentação jurídica robusta que protege ambas as partes, eliminando ambiguidades e garantindo direitos e deveres bem definidos. Cada contrato é personalizado conforme a necessidade específica do serviço.</p>
+              <ul>
+                <li>Termos claros e compreensíveis</li>
+                <li>Cláusulas de proteção para clientes e prestadores</li>
+                <li>Transparência total nas condições</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="tab-pane" id="tab2">
+            <div class="tab-visual">
+              <i class="fas fa-lock"></i>
+            </div>
+            <div class="tab-text">
+              <h3>Sistema de Pagamento Seguro</h3>
+              <p>Sistema de pagamento dividido (50% adiantado + 50% na conclusão) que assegura comprometimento e satisfação de ambas as partes, eliminando riscos financeiros.</p>
+              <ul>
+                <li>50% inicial para cobrir materiais e deslocamento</li>
+                <li>50% final após aprovação do serviço</li>
+                <li>Proteção contra pagamentos não autorizados</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="tab-pane" id="tab3">
+            <div class="tab-visual">
+              <i class="fas fa-percentage"></i>
+            </div>
+            <div class="tab-text">
+              <h3>Comissão Justa e Transparente</h3>
+              <p>Apenas 30% de comissão, a mais competitiva do mercado, sem custos ocultos ou taxas surpresa em qualquer transação.</p>
+              <ul>
+                <li>Taxa única sem surpresas</li>
+                <li>Sem custos de cadastro ou mensalidades</li>
+                <li>Transparência total nos valores</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="tab-pane" id="tab4">
+            <div class="tab-visual">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <div class="tab-text">
+              <h3>Proteção Jurídica Integral</h3>
+              <p>Assessoria jurídica integrada para mediação de conflitos, garantindo soluções justas e imparciais para eventuais disputas.</p>
+              <ul>
+                <li>Mediação especializada em conflitos</li>
+                <li>Acompanhamento jurídico completo</li>
+                <li>Resolução ágil de problemas</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="tab-pane" id="tab5">
+            <div class="tab-visual">
+              <i class="fas fa-star"></i>
+            </div>
+            <div class="tab-text">
+              <h3>Pioneiros no Mercado</h3>
+              <p>Primeiro modelo abrangente de intermediação de serviços em Moçambique, estabelecendo um novo padrão de qualidade e confiança no mercado.</p>
+              <ul>
+                <li>Modelo exclusivo e patentado</li>
+                <li>Primeira plataforma do género em Moçambique</li>
+                <li>Padrões de qualidade inéditos no mercado</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="tab-pane" id="tab6">
+            <div class="tab-visual">
+              <i class="fas fa-headset"></i>
+            </div>
+            <div class="tab-text">
+              <h3>Suporte Contínuo</h3>
+              <p>Acompanhamento em todas as etapas do processo, desde a solicitação até a conclusão e pós-venda do serviço.</p>
+              <ul>
+                <li>Suporte personalizado 24/7</li>
+                <li>Acompanhamento em todas as etapas</li>
+                <li>Resposta rápida a solicitações</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONAMOS -->
+  <section class="how-it-works-section">
+    <div class="how-it-works-container">
+      <h2 class="section-title">Como Funcionamos</h2>
+      <p class="section-subtitle">Um processo simples e eficiente em 4 etapas</p>
+      
+      <div class="process-cards">
+        <div class="process-card">
+          <div class="process-number">01</div>
+          <div class="process-icon">
+            <i class="fas fa-edit"></i>
+          </div>
+          <h3>Solicitação</h3>
+          <p>O cliente descreve o serviço necessário através da nossa plataforma com todos os detalhes importantes.</p>
+          <div class="process-arrow">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+        
+        <div class="process-card">
+          <div class="process-number">02</div>
+          <div class="process-icon">
+            <i class="fas fa-handshake"></i>
+          </div>
+          <h3>Intermediação</h3>
+          <p>Conectamos o cliente aos prestadores mais qualificados para o serviço, facilitando a negociação.</p>
+          <div class="process-arrow">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+        
+        <div class="process-card">
+          <div class="process-number">03</div>
+          <div class="process-icon">
+            <i class="fas fa-tools"></i>
+          </div>
+          <h3>Execução</h3>
+          <p>O prestador selecionado realiza o serviço com excelência, qualidade e dentro do prazo combinado.</p>
+          <div class="process-arrow">
+            <i class="fas fa-arrow-right"></i>
+          </div>
+        </div>
+        
+        <div class="process-card">
+          <div class="process-number">04</div>
+          <div class="process-icon">
+            <i class="fas fa-check-circle"></i>
+          </div>
+          <h3>Conclusão</h3>
+          <p>Avaliação do serviço, liberação do pagamento e garantia de satisfação para ambas as partes.</p>
+        </div>
+      </div>
+      
+      <div class="process-illustration">
+        <div class="illustration-container">
+          <div class="illustration-item illustration-1">
+            <i class="fas fa-user"></i>
+            <span>Cliente</span>
+          </div>
+          <div class="illustration-item illustration-2">
+            <i class="fas fa-plug"></i>
+            <span>Plataforma IJH</span>
+          </div>
+          <div class="illustration-item illustration-3">
+            <i class="fas fa-user-tie"></i>
+            <span>Prestador</span>
+          </div>
+          <div class="connection-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACTO SOCIAL -->
+  <section class="impact-section">
+    <div class="impact-container">
+      <h2 class="section-title">Nosso Impacto</h2>
+      <p class="section-subtitle">Transformando vidas e impulsionando o desenvolvimento de Moçambique</p>
+      
+      <div class="impact-stats">
+        <div class="impact-stat">
+          <div class="stat-circle" data-percent="71" data-duration="2000">
+            <span class="stat-value">0</span>
+            <span class="stat-plus">+</span>
+          </div>
+          <h4>Prestadores Ativos</h4>
+          <p>Profissionais qualificados conectados a oportunidades</p>
+        </div>
+        
+        <div class="impact-stat">
+          <div class="stat-circle" data-percent="100" data-duration="2000">
+            <span class="stat-value">0</span>
+            <span class="stat-plus">+</span>
+          </div>
+          <h4>Serviços Concluídos</h4>
+          <p>Projetos entregues com excelência e qualidade</p>
+        </div>
+        
+        <div class="impact-stat">
+          <div class="stat-circle" data-percent="98" data-duration="2000">
+            <span class="stat-value">0</span>
+            <span class="stat-percent">%</span>
+          </div>
+          <h4>Satisfação do Cliente</h4>
+          <p>Clientes satisfeitos com nossos serviços</p>
+        </div>
+        
+        <div class="impact-stat">
+          <div class="stat-circle" data-percent="24" data-duration="2000">
+            <span class="stat-value">0</span>
+            <span class="stat-hours">h</span>
+          </div>
+          <h4>Tempo de Atendimento</h4>
+          <p>Resposta média para solicitações</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAMADA PARA AÇÃO -->
+  <section class="cta-section">
+    <div class="cta-container">
+      <div class="cta-content">
+        <h2>Pronto para Fazer Parte Desta Transformação?</h2>
+        <p>Junte-se a centenas de clientes e prestadores que já descobriram uma nova maneira de conectar e crescer juntos</p>
+        <div class="cta-buttons">
+          <a href="contato.html" class="btn btn-primary shine-effect">
+            <span class="btn-icon"><i class="fas fa-handshake"></i></span>
+            Quero Contratar um Serviço
+          </a>
+          <a href="contato.html" class="btn btn-secondary shine-effect">
+            <span class="btn-icon"><i class="fas fa-user-tie"></i></span>
+            Quero Ser Prestador
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-about">
+        <div class="footer-logo">
+          <img src="Logo IJH PNG.png" alt="IJH Investimentos" class="logo-image">
+        </div>
+        <p>A IJH Investimentos conecta clientes a profissionais qualificados com segurança e transparência.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-contact">
+        <h3 class="footer-heading">Contato</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Bairo Macombre</p>
+        <p><i class="fas fa-phone"></i> +258 85-851-8171</p>
+        <p><i class="fas fa-envelope"></i> ijhinvestimentos@gmail.com</p>
+        <p><i class="fas fa-clock"></i> Seg-Sex: 9h-18h | Sáb: 10h-14h</p>
+      </div>
+    </div>
+      
+    <div class="copyright">
+      <p>© 2025 IJH Investimentos. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+  <script src="SobreNos.js"></script>
+</body>
+</html>

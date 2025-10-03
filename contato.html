@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - IJH Investimentos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="contato.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <div class="logo">
+                <img src="Logo IJH PNG.png" alt="IJH Investimentos" class="logo-image">
+            </div>
+
+            <nav class="nav">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link-item">Início</a></li>
+                    <li><a href="SobreNos.html" class="nav-link-item">Sobre Nós</a></li>
+                    <li><a href="services.html" class="nav-link-item">Serviços</a></li>
+                    <li><a href="ComoFunciona.html" class="nav-link-item">Como Funciona</a></li>
+                    <li><a href="contato.html" class="nav-link-item active">Contato</a></li>
+                </ul>
+            </nav>
+
+            <button id="hamburger" class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- SIDEBAR MOBILE -->
+    <aside id="sidebar" class="sidebar" aria-hidden="true">
+        <div class="sidebar-close">
+            <i class="fas fa-times"></i>
+        </div>
+        <ul>
+            <li><a href="index.html" class="sidebar-link"><i class="fas fa-home sidebar-icon"></i>Início</a></li>
+            <li><a href="SobreNos.html" class="sidebar-link"><i class="fas fa-info-circle sidebar-icon"></i>Sobre Nós</a></li>
+            <li><a href="services.html" class="sidebar-link"><i class="fas fa-tools sidebar-icon"></i>Serviços</a></li>
+            <li><a href="ComoFunciona.html" class="sidebar-link"><i class="fas fa-cogs sidebar-icon"></i>Como Funciona</a></li>
+            <li><a href="contato.html" class="sidebar-link active"><i class="fas fa-envelope sidebar-icon"></i>Contato</a></li>
+        </ul>
+    </aside>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="hero-background">
+            <div class="hero-orbs">
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+                <div class="orb orb-3"></div>
+            </div>
+            <div class="hero-grid-lines">
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+            </div>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">Conecte-se com a</span>
+                    <span class="title-line highlight">Excelência</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Sua ponte direta para soluções inteligentes. Converse com nossos especialistas 
+                    e transforme suas ideias em resultados extraordinários.
+                </p>
+                
+                <div class="hero-features">
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="feature-text">
+                            <strong>Resposta em 24h</strong>
+                            <span>Atendimento ágil</span>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="feature-text">
+                            <strong>98% de Satisfação</strong>
+                            <span>Qualidade garantida</span>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="feature-text">
+                            <strong>50+ Projetos</strong>
+                            <span>Experiência comprovada</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#form-tab" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Iniciar Conversa
+                    </a>
+                    <a href="tel:+258858518171" class="btn btn-secondary">
+                        <i class="fas fa-phone"></i>
+                        Ligar Agora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato por Holograma -->
+    <section class="hologram-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Escolha Sua Forma de Conexão</h2>
+                <p>Interface holográfica de contato - selecione o método preferido</p>
+            </div>
+            
+            <div class="hologram-grid">
+                <div class="hologram-card" data-method="voice">
+                    <div class="hologram-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Chamada de Voz</h3>
+                    <p>Conversa direta e pessoal para soluções rápidas</p>
+                    <div class="hologram-effect"></div>
+                </div>
+                
+                <div class="hologram-card" data-method="whatsapp">
+                    <div class="hologram-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Mensagens instantâneas com resposta imediata</p>
+                    <div class="hologram-effect"></div>
+                </div>
+                
+                <div class="hologram-card" data-method="message">
+                    <div class="hologram-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Mensagem</h3>
+                    <p>Detalhe seu projeto com calma, retornamos em 24h</p>
+                    <div class="hologram-effect"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interface de Contato Dinâmica -->
+    <section class="dynamic-contact" id="form-tab">
+        <div class="contact-interface">
+            <div class="interface-header">
+                <h3>Painel de Contato Interativo</h3>
+                <div class="interface-controls">
+                    <button class="control-btn active" data-tab="map">Localização</button>
+                </div>
+            </div>
+            
+            <div class="interface-content">
+                <!-- Aba do Mapa -->
+                <div class="tab-content active" id="map-tab-content">
+                    <div class="map-container-3d">
+                        <div class="map-visual">
+                            <div class="map-interface">
+                                <div class="map-point">
+                                    <div class="point-glow"></div>
+                                    <div class="point-core"></div>
+                                </div>
+                                <div class="map-ripple"></div>
+                            </div>
+                        </div>
+                        <div class="map-info">
+                            <h4>Nossa Localização Estratégica</h4>
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <strong>Bairo Macombre</strong>
+                                    <span>Centro Empresarial Moderno</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <strong>Segunda a Sexta: 9h-18h</strong>
+                                    <span>Sábados: 10h-14h (plantão)</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <strong>+258 85-851-8171</strong>
+                                    <span>Atendimento personalizado</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Interativo Melhorado -->
+    <section class="interactive-faq">
+        <div class="container">
+            <div class="faq-header">
+                <h2>Perguntas Frequentes</h2>
+                <p>Tire suas dúvidas sobre nosso processo de atendimento</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-visual">
+                    <div class="faq-orb">
+                        <div class="orb-core"></div>
+                        <div class="orb-ring"></div>
+                        <div class="orb-particle"></div>
+                    </div>
+                </div>
+                
+                <div class="faq-content">
+                    <div class="faq-accordion">
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                <div class="accordion-icon">
+                                    <i class="fas fa-calendar-check"></i>
+                                </div>
+                                <div class="accordion-title">
+                                    <h4>Como agendar uma consultoria inicial?</h4>
+                                    <span>Processo de agendamento e primeiros passos</span>
+                                </div>
+                                <div class="accordion-arrow">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                            <div class="accordion-content">
+                                <p>Nosso processo é simples e eficiente: utilize o formulário acima para descrever suas necessidades, ou ligue para nosso número. Agendamos uma reunião inicial gratuita de 30 minutos para entender profundamente seu projeto e apresentar como podemos ajudar.</p>
+                                <div class="accordion-tips">
+                                    <div class="tip">
+                                        <i class="fas fa-lightbulb"></i>
+                                        <span>Prepare-se com antecedência: tenha em mente seus objetivos principais</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                <div class="accordion-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="accordion-title">
+                                    <h4>Qual o tempo médio de resposta?</h4>
+                                    <span>Nossos prazos de atendimento</span>
+                                </div>
+                                <div class="accordion-arrow">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                            <div class="accordion-content">
+                                <p>Respondemos todas as consultas dentro de 24 horas úteis. Para casos urgentes, nosso WhatsApp garante resposta imediata durante o horário comercial. Projetos complexos podem demandar análise mais detalhada, mas sempre mantemos você informado sobre o andamento.</p>
+                                <div class="accordion-stats">
+                                    <div class="stat">
+                                        <strong>94%</strong>
+                                        <span>respostas em até 4h</span>
+                                    </div>
+                                    <div class="stat">
+                                        <strong>24h</strong>
+                                        <span>prazo máximo</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                <div class="accordion-icon">
+                                    <i class="fas fa-globe-americas"></i>
+                                </div>
+                                <div class="accordion-title">
+                                    <h4>Atendem internacionalmente?</h4>
+                                    <span>Alcance global dos nossos serviços</span>
+                                </div>
+                                <div class="accordion-arrow">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                            <div class="accordion-content">
+                                <p>Sim! Trabalhamos com clientes em todo o mundo através de reuniões virtuais, suporte remoto e acompanhamento digital. Já atendemos projetos em 15 países diferentes, adaptando nossa comunicação e metodologia para cada cultura e fuso horário.</p>
+                                <div class="accordion-features">
+                                    <span class="feature-tag">Reuniões multiculturais</span>
+                                    <span class="feature-tag">Suporte em 3 idiomas</span>
+                                    <span class="feature-tag">Adaptação a fusos horários</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                <div class="accordion-icon">
+                                    <i class="fas fa-lock"></i>
+                                </div>
+                                <div class="accordion-title">
+                                    <h4>Como é garantida a confidencialidade?</h4>
+                                    <span>Segurança das informações compartilhadas</span>
+                                </div>
+                                <div class="accordion-arrow">
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                            </div>
+                            <div class="accordion-content">
+                                <p>Utilizamos protocolos de segurança avançados, incluindo criptografia de ponta a ponta, NDAs personalizados e servidores protegidos. Suas informações são tratadas com absoluta confidencialidade, seguindo as regulamentações GDPR e LGPD.</p>
+                                <div class="security-badges">
+                                    <div class="badge">
+                                        <i class="fas fa-shield-alt"></i>
+                                        <span>SSL 256-bit</span>
+                                    </div>
+                                    <div class="badge">
+                                        <i class="fas fa-file-contract"></i>
+                                        <span>NDA Automático</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <img src="Logo IJH PNG.png" alt="IJH Investimentos" class="logo-image">
+                </div>
+                <p>A IJH Investimentos conecta clientes a profissionais qualificados com segurança e transparência.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-contact">
+                <h3 class="footer-heading">Contato</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Bairo Macombre</p>
+                <p><i class="fas fa-phone"></i> +258 85-851-8171</p>
+                <p><i class="fas fa-envelope"></i> ijhinvestimentos@gmail.com</p>
+                <p><i class="fas fa-clock"></i> Seg-Sex: 9h-18h | Sáb: 10h-14h</p>
+                <div class="professional-links">
+                    <a href="index.html"><i class="fas fa-globe"></i> Site Corporativo</a>
+                    <a href="SerPrestador.html"><i class="fas fa-briefcase"></i> Portal do Prestador</a>
+                    <a href="SobreNos.html"><i class="fas fa-user"></i> Área do Cliente</a>
+                </div>
+            </div>
+        </div>
+            
+        <div class="copyright">
+            <p>&copy; 2025 IJH Investimentos. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="contato.js"></script>
+</body>
+</html>
